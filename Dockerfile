@@ -4,7 +4,7 @@ LABEL maintainer "NoEnv"
 LABEL version "1.0.19"
 LABEL description "Gitea Action Runner Images based on Fedora"
 
-ENV NODE_VERSION=24.22.3 \
+ENV NODE_VERSION=24.23.0 \
     RUST_VERSION=1.100.1 \
     GT_VERSION=2.0.0 \
     STORAGE_DRIVER=vfs \
