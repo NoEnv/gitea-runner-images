@@ -1,12 +1,12 @@
 FROM registry.fedoraproject.org/fedora-minimal:45
 
 LABEL maintainer "NoEnv"
-LABEL version "1.0.19"
+LABEL version "1.0.20"
 LABEL description "Gitea Action Runner Images based on Fedora"
 
-ENV NODE_VERSION=24.23.0 \
+ENV NODE_VERSION=24.24.0 \
     RUST_VERSION=1.100.1 \
-    GT_VERSION=2.0.0 \
+    GT_VERSION=2.1.0 \
     STORAGE_DRIVER=vfs \
     RUSTUP_HOME=/usr/local/rustup \
     CARGO_HOME=/usr/local/cargo \
